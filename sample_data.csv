@@ -1,0 +1,11 @@
+CustomerID,Age,Income,Region,Product,PurchaseAmount,Churn
+1,25,45000,South,Internet,120,0
+2,34,62000,East,Mobile,200,0
+3,29,52000,West,Internet,90,1
+4,42,80000,South,TV,300,0
+5,37,73000,East,Mobile,250,0
+6,23,39000,North,Internet,70,1
+7,48,91000,West,TV,400,0
+8,31,58000,South,Mobile,180,1
+9,27,49000,East,Internet,110,0
+10,45,85000,North,TV,350,0
